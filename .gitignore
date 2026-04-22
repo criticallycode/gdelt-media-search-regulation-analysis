@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment / credentials
+.env
+*.json.key
+google_credentials.json
+service_account*.json
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Installer — large binary, not part of the analysis
+google-cloud-cli-installer.exe
+
+# Document backups created by fix_documents.py
+*.docx.bak
+
+# LibreOffice/Word lock files
+.~lock.*
+
+# Stale PDF (superseded by the corrected DOCX)
+Gdelt regulation analysis full report.pdf
+
+# Internal planning and cost-tracking docs (not part of findings)
+project_plan.md
+cost_tracking.md
+
+# One-off fix script — not needed for replication
+fix_documents.py
+
+# Intermediate/diagnostic data files not needed for replication
+data/daily_correlation_data.csv
+data/coverage_spikes.csv
+data/tone_anomalies.csv
+data/top_sources.csv
+data/top_sources_jan2024.csv
+data/keyword_validation_jan2024.csv
+data/source_coverage_stats.csv
+data/source_diversity.csv
+data/correlations_volume_tone.csv
+data/event_window_results.csv
+data/geographic_coverage.csv
+
+# Charts not used in the blog post or full report figures
+data/chart_composite_index.png
+data/chart_event_windows.png
+data/chart_geographic_coverage.png
+data/chart_granger_ai.png
+data/chart_granger_nuclear.png
+data/chart_irf_ai.png
+data/chart_irf_nuc.png
+data/chart_panel_coefs.png
+data/chart_panel_mediation.png
+data/chart_panel_tone_by_media.png
+data/chart_regression_fit.png
+data/chart_robustness_coefs.png
+data/chart_robustness_geographic.png
+data/chart_robustness_lifecycle.png
+data/chart_source_diversity.png
+data/chart_spike_tone_relationship.png
+data/chart_spikes_timeline.png
+data/chart_state_vs_independent_volume.png
+data/chart_synthesis_main_effects.png
+data/chart_synthesis_state_vs_ind.png
+data/chart_synthesis_technology.png
+data/chart_synthesis_timeline.png
+data/chart_tone_distribution.png
+data/chart_volume_over_time.png
+data/chart_volume_vs_tone_scatter.png
+data/chart_week6_summary.png

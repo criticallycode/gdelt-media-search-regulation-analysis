@@ -1,0 +1,184 @@
+
+WEEK 9 FINDINGS SUMMARY
+========================
+GDELT Technology Discourse Analysis: AI vs Nuclear Energy, 2015-2025
+Data: GDELT GKG, sampled (every 7th day), N = 130 months (Feb 2015 - Nov 2025)
+Analysis: Weeks 3-8
+
+NOTE ON POST-AUDIT CORRECTIONS (April 2026):
+A post-completion audit identified that the panel regressions in weeks 7 and 8
+used non-stationary series in levels without first-differencing. ADF tests
+confirm that AI log_volume (p=0.412), AI avg_tone (p=0.109), AI search_interest
+(p=0.999), and Nuclear log_volume (p=0.543) are non-stationary (I(1)). After
+applying the same first-differencing treatment used in week6_var.py, the
+search_interest -> regulation result does not survive in any of the six
+robustness specifications (all p > 0.20). Finding 3 below has been revised
+accordingly. Findings 1, 2, 4-8 are unaffected.
+
+================================================================================
+FINDING 1: AI COVERAGE IS CONSISTENTLY POSITIVE; NUCLEAR COVERAGE IS NEGATIVE
+================================================================================
+AI media tone averaged +0.535 over the full study period, remaining
+predominantly positive throughout. Nuclear energy averaged -1.025,
+persistently negative.
+
+Trajectory:
+  AI tone 2015 avg:  -0.259
+  AI tone 2022 avg:  +0.816
+  AI tone 2025 avg:  +1.256  (Jan-Nov 2025 average, sampled data)
+
+AI coverage became more positive through the ChatGPT era (late 2022 - mid 2023),
+but has shown increased volatility since mid-2024. Nuclear tone, while negative
+on average, showed improvement after 2021 IEA net-zero reporting.
+
+================================================================================
+FINDING 2: PUBLIC INTEREST LEADS MEDIA TONE (NOT THE REVERSE)
+================================================================================
+Cross-lag correlations show a strong, near-symmetric association between AI
+media tone and public search interest (peak r = +0.641). The symmetry prevents
+a directional interpretation from cross-lag analysis alone.
+
+Granger causality (VAR, BIC-selected lag 1, non-stationary series differenced):
+  Only one result survives BH-FDR correction across all 28 pairwise tests:
+    AI: search_interest -> tone   raw p = 0.0002,  BH-FDR adjusted p = 0.006 ***
+
+  This runs in the REVERSE direction from agenda-setting: rising public
+  search interest Granger-causes more positive subsequent AI coverage.
+  Media coverage does not significantly Granger-cause search interest
+  (tone -> search_interest: p = 0.905; log_volume -> search_interest: p = 0.660).
+
+  For nuclear, a suggestive signal (search_interest -> log_volume, raw p = 0.014)
+  does not survive correction (BH-FDR adjusted p = 0.199).
+
+Interpretation: The data is consistent with a mutually reinforcing co-evolution
+between AI media coverage and public attention. The only confirmed directional
+signal runs from public interest to media tone, not the reverse.
+
+Note on week9_findings.txt v1 error: The original version of this file
+incorrectly stated "AI: log_volume -> search_interest p = 0.029" as a confirmed
+Granger result. This was the raw p-value for a result that does NOT survive
+BH-FDR correction (adjusted p = 0.242) and should not have been highlighted.
+
+================================================================================
+FINDING 3: SEARCH INTEREST -> REGULATION — INCONCLUSIVE (REVISED)
+================================================================================
+ORIGINAL CLAIM (retracted): Panel regression (entity FE) showed search interest
+significantly predicting regulatory events at leads of 1, 2, and 4 months,
+robust across all six lag/tone-metric specifications.
+
+REVISED FINDING: This result does not survive stationarity correction.
+
+The original regressions used non-stationary series (AI search_interest,
+AI log_volume, AI avg_tone) in levels. After first-differencing these series
+(consistent with the treatment in week6_var.py), no specification yields a
+significant coefficient for search_interest at any forecast horizon:
+
+  Lag 1 / Avg tone:       coef=-0.021, p=0.230  (was: +0.020, p=0.031 *)
+  Lag 1 / Tone vol:       coef=-0.022, p=0.221  (was: +0.022, p=0.021 *)
+  Lag 2 / Avg tone:       coef=-0.017, p=0.243  (was: +0.025, p=0.003 **)
+  Lag 2 / Tone vol:       coef=-0.013, p=0.296  (was: +0.031, p<0.001 ***)
+  Lag 3 / Avg tone:       coef=+0.011, p=0.624  (was: +0.036, p<0.001 ***)
+  Lag 3 / Tone vol:       coef=-0.001, p=0.969  (was: +0.035, p<0.001 ***)
+
+The sign reversals at shorter lags further indicate that the original results
+reflected shared upward trends (spurious regression) rather than a genuine
+predictive relationship. R² collapses from 0.07-0.12 to 0.008-0.030.
+
+CONCLUSION: The panel OLS evidence for search interest predicting regulation
+should be treated as inconclusive. The Granger causality framework in week6
+(which correctly differences non-stationary series) found no significant
+predictive relationship from search interest to event counts either
+(AI: search_interest -> event_count, BH-FDR adjusted p = 0.411).
+
+Recommendation: Replication with longer time series or daily-resolution data
+is needed before this hypothesis can be confirmed or refuted.
+
+================================================================================
+FINDING 4: POST-CHATGPT SURGE IN AI REGULATION
+================================================================================
+AI regulatory events per month:
+  Pre-ChatGPT  (before Nov 2022): 0.151 events/month
+  Post-ChatGPT (from Nov 2022):   1.000 events/month  (six-fold increase)
+
+AI Google search interest:
+  Pre-ChatGPT:  16.0 (index)
+  Post-ChatGPT: 42.3 (index)
+
+The ChatGPT launch created a structural break in both public attention and
+regulatory activity. Restrictive events account for an increasing share of
+post-2024 AI regulation. Note: this finding is descriptive; the panel regression
+evidence that search interest causally drives regulation is not confirmed (see
+Finding 3).
+
+================================================================================
+FINDING 5: MEDIATION — SUGGESTIVE PATTERN, NOT CONFIRMED
+================================================================================
+Mediation analysis (pooled OLS, Baron & Kenny procedure):
+  Step 1 (tone -> search):         b = +3.827, p < 0.001 ***
+  Step 2 (search -> events):       b = +0.209, p < 0.001 ***
+  Step 3a (tone -> events, direct):  b = +0.104, p = 0.053  (marginal)
+  Step 3b (tone -> events, +search): b = +0.050, p = 0.362  (attenuated 52%)
+
+The pattern is consistent with partial mediation through public attention,
+but the Baron & Kenny precondition (significant direct path) is only marginally
+met (p = 0.053). Given that the panel regression evidence for the search ->
+regulation link does not survive stationarity correction (Finding 3), the
+mediation chain as a whole should be treated as suggestive rather than confirmed.
+
+Note on week9_findings.txt v1 error: The original version reported incorrect
+mediation coefficients (b=+1.52 for Step 1, b=+0.10 for Step 2). The correct
+values from mediation_results.csv are b=+3.827 and b=+0.209 respectively.
+
+================================================================================
+FINDING 6: STATE MEDIA IS MORE POSITIVE THAN INDEPENDENT MEDIA
+================================================================================
+Mean tone by media type and technology:
+  AI      - State: +1.25    Independent: +0.72  (gap: +0.53)
+  Nuclear - State: +0.28    Independent: -0.91  (gap: +1.19)
+
+State-controlled outlets cover both technologies more favourably. The gap is
+largest for nuclear, where independent media remains decidedly negative while
+state outlets are mildly positive. This may reflect state energy policy alignment
+in countries with significant nuclear capacity (France, China, Russia).
+
+================================================================================
+FINDING 7: GEOGRAPHIC HETEROGENEITY (IDENTIFIED SOURCES ONLY)
+================================================================================
+Note: 98.5% of sources had unknown country codes; results based on a small
+fraction of identified sources. Treat as illustrative only.
+
+Mean tone by region:
+  AI      - US sources: +1.75    Non-US: +1.36
+  Nuclear - US sources: +0.84    Non-US: +0.02
+
+================================================================================
+LIFECYCLE ANALYSIS
+================================================================================
+AI tone -> search interest correlation by era (from lifecycle_results.csv):
+  Early (2015-2019): r = +0.187, p = 0.161, n = 58  (not significant)
+  Late  (2020-2025): r = +0.364, p = 0.002, n = 70  (significant)
+
+The association between AI media tone and public search interest has strengthened
+over time, consistent with deepening co-evolution as the technology became more
+societally salient post-2020. This does not establish directional causality.
+
+================================================================================
+LIMITATIONS
+================================================================================
+1. Sampled data (every 7th day) — reduces statistical power; event-study
+   precision limited for daily-level shocks.
+2. Geographic coverage: country codes available for only ~1.5% of sources.
+3. Non-stationarity: key series are I(1). Panel OLS in levels yields spurious
+   results (see Finding 3). VAR/Granger results are unaffected (correctly
+   differenced). Panel OLS after differencing shows no significant relationship.
+4. Regulatory events hand-coded from limited sources; count data is noisy and
+   sparse (mean 0.39 AI events/month), limiting power for regression.
+5. VAR with BIC-selected lag 1 is conservative and may miss relationships
+   operating at longer horizons. AIC selected 8 lags (near T/10 limit for
+   N=130), risking over-parameterisation.
+6. Google Trends indices are normalised within each search term and are not
+   directly comparable across technologies in absolute level.
+7. With only two panel entities (AI and nuclear), causal mediation inference
+   is not formally possible. Results should be treated as descriptive.
+
+================================================================================

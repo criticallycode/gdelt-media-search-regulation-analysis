@@ -1,0 +1,133 @@
+source,media_type,country,notes
+sohu.com,state,CN,Sohu - Chinese portal (state-influenced)
+tmcnet.com,aggregator,US,TMCnet - tech/telecom content aggregator (no original reporting)
+yahoo.com,aggregator,US,Yahoo News - aggregates wire content
+streetinsider.com,financial,US,StreetInsider - US financial news
+marketscreener.com,financial,FR,MarketScreener - French financial market data
+prnewswire.com,newswire,US,PR Newswire - press release distribution
+finanznachrichten.de,financial,DE,Finanznachrichten - German financial news aggregator
+china.com,state,CN,China.com - Chinese state-affiliated portal
+sina.com.cn,state,CN,Sina - Chinese portal (state-influenced)
+theenterpriseleader.com,aggregator,US,Enterprise Leader - US business content aggregator
+indiatimes.com,independent,IN,India Times - Times of India group
+themarketsdaily.com,financial,US,Markets Daily - US financial aggregator
+forbes.com,independent,US,Forbes
+etnews.com,independent,KR,ET News - South Korean tech news
+wkrb13.com,financial,US,WKRB - US financial news aggregator
+tickerreport.com,financial,US,Ticker Report - US financial news
+163.com,state,CN,NetEase - Chinese portal (state-influenced)
+dailypolitical.com,aggregator,US,Daily Political - US news aggregator (syndicated)
+lelezard.com,newswire,CA,Lelezard - Canadian press release distribution
+cfi.net.cn,state,CN,CFI - Chinese financial info (state-affiliated)
+menafn.com,financial,JO,MENAFN - Middle East/North Africa financial news
+biztoc.com,aggregator,US,BizToc - US business news aggregator
+cnfol.com,state,CN,CNFol - Chinese financial news (state-affiliated)
+itnewsonline.com,aggregator,US,IT News Online - US tech content aggregator
+pikiran-rakyat.com,independent,ID,Pikiran Rakyat - Indonesian newspaper
+boursier.com,financial,FR,Boursier - French financial news
+fool.com,financial,US,Motley Fool - US financial advice/analysis
+globenewswire.com,newswire,US,GlobeNewsWire - press release distribution
+stcn.com,state,CN,Securities Times - Chinese state financial media
+dostor.org,independent,EG,Dostor - Egyptian news
+mt.co.kr,financial,KR,Money Today - South Korean financial news
+it-online.co.za,independent,ZA,IT-Online - South African tech news
+di.se,independent,SE,Dagens Industri - Swedish business daily
+ifeng.com,state,CN,iFeng/Phoenix New Media - Chinese (state-influenced)
+openpr.com,newswire,DE,OpenPR - German press release platform
+heraldcorp.com,independent,KR,Herald Corporation - South Korean media
+vetogate.com,independent,EG,Vetogate - Egyptian news
+seekingalpha.com,financial,US,Seeking Alpha - US investor analysis platform
+zonebourse.com,financial,FR,Zonebourse - French financial news
+udn.com,independent,TW,United Daily News - Taiwanese newspaper
+chinaz.com,state,CN,Chinaz - Chinese tech/webmaster portal (state-influenced)
+sudouest.fr,independent,FR,Sud Ouest - French regional newspaper
+bignewsnetwork.com,aggregator,US,Big News Network - news aggregator
+pr-inside.com,newswire,DE,PR-Inside - press release platform
+modernreaders.com,aggregator,US,Modern Readers - US news aggregator
+zdnet.co.kr,independent,KR,ZDNet Korea - South Korean tech news
+xinhuanet.com,state,CN,Xinhua - Chinese state news agency
+cnews.ru,state,RU,CNews - Russian tech news (state-influenced)
+etfdailynews.com,financial,US,ETF Daily News - US financial news
+people.com.cn,state,CN,People's Daily Online - Chinese Communist Party newspaper
+eastmoney.com,state,CN,East Money - Chinese financial (state-affiliated)
+itexpo.com,aggregator,US,ITEXPO - US tech conference content site
+eagletribune.com,independent,US,Eagle-Tribune - US local newspaper
+moneycontrol.com,financial,IN,MoneyControl - Indian financial news
+ladepeche.fr,independent,FR,La Depeche - French regional newspaper
+bnnbloomberg.ca,independent,CA,BNN Bloomberg Canada
+wnp.pl,independent,PL,WNP - Polish industry/energy news
+baomoi.com,aggregator,VN,Baomoi - Vietnamese news aggregator
+benzinga.com,financial,US,Benzinga - US financial news
+geeky-gadgets.com,aggregator,GB,Geeky Gadgets - UK tech blog/aggregator
+financialexpress.com,independent,IN,Financial Express - Indian business newspaper
+almasryalyoum.com,independent,EG,Al-Masry Al-Youm - Egyptian newspaper
+miragenews.com,newswire,AU,Mirage News - Australian press release aggregator
+inewsgr.com,independent,GR,iNews Greece - Greek news
+aninews.in,newswire,IN,ANI News - Asian News International (Indian wire service)
+ziarelive.ro,aggregator,RO,Ziarelive - Romanian news aggregator
+america-retail.com,independent,CL,America Retail - Chilean retail/tech news
+polit.ru,independent,RU,Polit.ru - Russian analytical news
+newswise.com,newswire,US,Newswise - US research/academic press release distribution
+ltn.com.tw,independent,TW,Liberty Times Net - Taiwanese newspaper
+shorouknews.com,independent,EG,Shorouk News - Egyptian newspaper
+pymnts.com,independent,US,PYMNTS - US fintech news
+einnews.com,newswire,US,EIN News - press release/news aggregator
+hankyung.com,independent,KR,Hankyung - South Korean business daily
+zol.com.cn,state,CN,ZOL - Chinese tech review (state-influenced)
+itbusinessnet.com,aggregator,US,IT Business Net - US tech content aggregator
+qianlong.com,state,CN,Qianlong - Beijing municipal state media
+sina.com.hk,state,CN,Sina Hong Kong - Chinese portal (state-influenced)
+elfagr.org,independent,EG,El Fagr - Egyptian news
+hpcwire.com,independent,US,HPCwire - US high-performance computing news
+newspim.com,financial,KR,NewsPim - South Korean financial news
+terra.com.mx,aggregator,MX,Terra Mexico - news aggregator portal
+newswiretoday.com,newswire,US,Newswire Today - press release distribution
+cna.com.tw,independent,TW,Central News Agency - Taiwanese wire service
+techcrunch.com,independent,US,TechCrunch - US tech news
+zawya.com,financial,AE,Zawya - UAE/MENA business/financial news
+corp.cnews.ru,state,RU,CNews Corp - Russian tech news (state-influenced)
+etoday.co.kr,independent,KR,eToday - South Korean news
+china.com.cn,state,CN,China.com.cn - Chinese state portal
+yangtse.com,state,CN,Yangtse Evening Post - Chinese state-affiliated
+techradar.com,independent,GB,TechRadar - UK tech news
+wallstreet-online.de,financial,DE,Wallstreet-Online - German financial forum
+albawabhnews.com,independent,EG,Albawabh News - Egyptian news
+thehindu.com,independent,IN,The Hindu - Indian newspaper
+thefastmode.com,independent,US,The Fast Mode - telecom/tech news
+jdsupra.com,aggregator,US,JD Supra - US legal/business content platform
+livemint.com,independent,IN,LiveMint - Indian business newspaper (HT group)
+businessinsider.com,independent,US,Business Insider
+citnews.com.cn,state,CN,CIT News - Chinese IT news (state-affiliated)
+news.cn,state,CN,Xinhua News.cn - Chinese state news agency
+rt.com,state,RU,Russia Today - Russian state media
+sputniknews.com,state,RU,Sputnik - Russian state media
+tass.com,state,RU,TASS - Russian state news agency
+chinadaily.com.cn,state,CN,China Daily - Chinese state media
+globaltimes.cn,state,CN,Global Times - Chinese state tabloid
+presstv.ir,state,IR,Press TV - Iranian state media
+en.farsnews.ir,state,IR,Fars News - Iranian semi-official
+aa.com.tr,state,TR,Anadolu Agency - Turkish state media
+bbc.co.uk,independent,GB,BBC - UK public broadcaster (editorially independent)
+bbc.com,independent,GB,BBC international
+nytimes.com,independent,US,New York Times
+washingtonpost.com,independent,US,Washington Post
+theguardian.com,independent,GB,The Guardian
+reuters.com,independent,GB,Reuters
+apnews.com,independent,US,Associated Press
+bloomberg.com,independent,US,Bloomberg
+ft.com,independent,GB,Financial Times
+wsj.com,independent,US,Wall Street Journal
+cnn.com,independent,US,CNN
+aljazeera.com,independent,QA,Al Jazeera (editorially independent despite state funding)
+france24.com,independent,FR,France 24
+dw.com,independent,DE,Deutsche Welle
+japantimes.co.jp,independent,JP,Japan Times
+scmp.com,independent,HK,South China Morning Post
+4-traders.com,financial,FR,4-Traders - French financial data aggregator
+marketwatch.com,financial,US,MarketWatch - US financial news (Dow Jones)
+prweb.com,newswire,US,PRWeb - Cision press release distribution
+fasopresse.net,independent,BF,Faso Presse - Burkina Faso news agency
+toptechnews.com,aggregator,US,Top Tech News - tech content aggregator
+sys-con.com,aggregator,US,SYS-CON Media - IT content aggregator
+msn.com,aggregator,US,MSN News - Microsoft news aggregator
+chinatimes.com,independent,TW,China Times - Taiwanese newspaper

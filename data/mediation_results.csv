@@ -1,0 +1,18 @@
+step,description,predictor,coef,SE,pvalue,sig,r_squared,n
+Step_1_Tone_to_Search,Does past tone predict search interest?,const,12.164598,1.18785,0.0,***,0.3977,258
+Step_1_Tone_to_Search,Does past tone predict search interest?,tone_lag1,3.826708,0.768643,1e-06,***,0.3977,258
+Step_1_Tone_to_Search,Does past tone predict search interest?,is_ai,9.075262,1.735896,0.0,***,0.3977,258
+Step_2_Search_to_Regulation,Does past search interest predict regulatory events?,const,0.481223,0.068579,0.0,***,0.0571,258
+Step_2_Search_to_Regulation,Does past search interest predict regulatory events?,search_lag1_z,0.209249,0.053592,0.000121,***,0.0571,258
+Step_2_Search_to_Regulation,Does past search interest predict regulatory events?,is_ai,-0.210508,0.106977,0.050176,.,0.0571,258
+Step_3a_Tone_to_Regulation_direct,Does past tone predict regulation directly (no mediator)?,const,0.463641,0.083004,0.0,***,0.0153,258
+Step_3a_Tone_to_Regulation_direct,Does past tone predict regulation directly (no mediator)?,tone_lag1,0.104248,0.053711,0.053372,.,0.0153,258
+Step_3a_Tone_to_Regulation_direct,Does past tone predict regulation directly (no mediator)?,is_ai,-0.123845,0.121301,0.308233,,0.0153,258
+Step_3b_Tone_to_Regulation_mediated,Does direct path weaken when controlling for search?,const,0.523991,0.083075,0.0,***,0.0602,258
+Step_3b_Tone_to_Regulation_mediated,Does direct path weaken when controlling for search?,tone_lag1,0.050047,0.054829,0.362224,,0.0602,258
+Step_3b_Tone_to_Regulation_mediated,Does direct path weaken when controlling for search?,search_lag1_z,0.194768,0.055908,0.000582,***,0.0602,258
+Step_3b_Tone_to_Regulation_mediated,Does direct path weaken when controlling for search?,is_ai,-0.27132,0.126056,0.03231,*,0.0602,258
+SUMMARY_attenuation,Attenuation of tone->regulation direct path when search added,tone_lag1,51.99,,,,,258
+Poisson_mediation_robustness,Poisson GLM with both tone and search as predictors,tone_lag1,0.182337,0.142416,0.200434,,,258
+Poisson_mediation_robustness,Poisson GLM with both tone and search as predictors,search_lag1_z,0.304642,0.100888,0.002531,**,,258
+Poisson_mediation_robustness,Poisson GLM with both tone and search as predictors,is_ai,-0.639776,0.286688,0.025641,*,,258

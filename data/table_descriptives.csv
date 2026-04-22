@@ -1,0 +1,13 @@
+Technology,Variable,N,Mean,Std,Min,P25,Median,P75,Max
+AI,Log article volume,130,6.166,0.557,4.443,5.825,6.261,6.636,6.983
+AI,Average tone,130,0.535,0.662,-1.189,0.107,0.526,0.882,2.676
+AI,Tone volatility,130,1.364,0.32,0.802,1.135,1.319,1.554,2.793
+AI,Google search interest,130,23.162,14.678,8.0,16.0,19.0,33.0,87.0
+AI,Regulatory events / month,130,0.392,0.762,0.0,0.0,0.0,1.0,4.0
+AI,Restrictive events / month,130,0.169,0.416,0.0,0.0,0.0,0.0,2.0
+Nuclear,Log article volume,130,3.684,0.545,2.398,3.314,3.738,4.078,5.268
+Nuclear,Average tone,130,-1.025,0.947,-4.3,-1.642,-1.02,-0.426,1.113
+Nuclear,Tone volatility,129,1.852,0.642,0.252,1.425,1.795,2.279,3.561
+Nuclear,Google search interest,130,8.227,2.613,4.769,6.769,7.808,8.769,21.769
+Nuclear,Regulatory events / month,130,0.354,0.645,0.0,0.0,0.0,1.0,3.0
+Nuclear,Restrictive events / month,130,0.1,0.326,0.0,0.0,0.0,0.0,2.0

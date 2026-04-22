@@ -1,0 +1,100 @@
+date,technology,event_type,country,description,stringency_change,source_url
+2012-02-10,nuclear,implementation,US,NRC issues combined operating licenses for Vogtle Units 3 & 4 — first new US nuclear construction permits in 30 years,less_restrictive,https://www.nrc.gov/reactors/new-reactors/large-lwr/col/vogtle
+2015-08-11,nuclear,implementation,JP,Japan restarts Sendai reactor Unit 1 — first restart under post-Fukushima safety regime,less_restrictive,https://www.nra.go.jp/english/
+2015-09-11,nuclear,implementation,DE,Germany closes Grafenrheinfeld nuclear plant ahead of 2022 phase-out schedule,more_restrictive,https://www.bmwi.de/
+2015-12-12,nuclear,proposal,INTL,Paris Agreement signed — pressures energy policy globally including nuclear vs renewables debate,neutral,https://unfccc.int/process-and-meetings/the-paris-agreement
+2016-04-26,nuclear,commemoration,INTL,30th anniversary of Chernobyl — renewed public debate on nuclear safety,neutral,https://www.iaea.org/
+2016-07-01,nuclear,implementation,FR,France passes Energy Transition Law — caps nuclear at 50% of electricity mix by 2025,more_restrictive,https://www.legifrance.gouv.fr/
+2017-05-01,nuclear,implementation,DE,Germany closes Gundremmingen B reactor,more_restrictive,https://www.bmwi.de/
+2017-07-07,nuclear,proposal,INTL,UN Treaty on Prohibition of Nuclear Weapons adopted (not ratified by nuclear states),more_restrictive,https://www.un.org/disarmament/wmd/nuclear/tpnw/
+2018-01-12,nuclear,proposal,US,Trump administration proposes subsidies for coal and nuclear to shore up grid resilience,less_restrictive,https://www.energy.gov/
+2018-06-01,nuclear,implementation,US,Exelon secures Illinois ZEC subsidies — prevents closure of Clinton and Quad Cities plants,less_restrictive,https://www.icc.illinois.gov/
+2018-09-01,nuclear,implementation,US,Three Mile Island closure announced — Exelon unable to secure Pennsylvania subsidies,more_restrictive,https://www.nrc.gov/
+2018-09-28,nuclear,implementation,US,Nuclear Energy Innovation Capabilities Act signed into law — funds advanced reactor R&D,less_restrictive,https://www.congress.gov/bill/115th-congress/senate-bill/97
+2019-01-01,nuclear,implementation,KR,South Korea begins reducing nuclear share under Moon administration energy policy,more_restrictive,https://www.motie.go.kr/
+2019-07-12,nuclear,implementation,BE,Belgium passes law to phase out nuclear by 2025,more_restrictive,https://www.fanc.fgov.be/
+2020-01-01,nuclear,implementation,DE,Germany closes Philippsburg 2 reactor,more_restrictive,https://www.bmwi.de/
+2020-07-01,nuclear,implementation,US,Duane Arnold nuclear plant closes early due to storm damage and economics,more_restrictive,https://www.nrc.gov/
+2021-02-22,nuclear,proposal,US,Biden administration signals support for existing nuclear fleet as part of clean energy agenda,less_restrictive,https://www.energy.gov/
+2021-07-14,nuclear,proposal,EU,European Commission includes nuclear in Taxonomy for Sustainable Finance (provisional),less_restrictive,https://ec.europa.eu/finance/
+2021-12-18,nuclear,implementation,TW,Taiwan referendum fails to reverse nuclear phase-out — phase-out continues,more_restrictive,https://www.nec.gov.tw/
+2021-12-18,nuclear,implementation,DE,Germany closes three of its last six nuclear plants,more_restrictive,https://www.bmwi.de/
+2022-02-10,nuclear,proposal,EU,EU Taxonomy formally includes nuclear energy as green investment,less_restrictive,https://ec.europa.eu/finance/
+2022-03-01,nuclear,proposal,INTL,Russia invades Ukraine — global energy crisis intensifies nuclear reconsideration debate,less_restrictive,https://www.iaea.org/
+2022-04-15,nuclear,implementation,DE,Germany extends last three nuclear plants through winter amid energy crisis,less_restrictive,https://www.bmwi.de/
+2022-08-09,nuclear,implementation,US,Inflation Reduction Act signed — includes production tax credits for existing nuclear plants,less_restrictive,https://www.congress.gov/bill/117th-congress/house-bill/5376
+2022-09-06,nuclear,implementation,BE,Belgium reverses nuclear phase-out — extends Doel 4 and Tihange 3 by 10 years,less_restrictive,https://www.fanc.fgov.be/
+2023-02-13,nuclear,proposal,US,Biden administration announces $6B civil nuclear credit program to save struggling plants,less_restrictive,https://www.energy.gov/
+2023-04-15,nuclear,implementation,DE,Germany closes final three nuclear power plants — phase-out complete,more_restrictive,https://www.bmwi.de/
+2023-07-31,nuclear,implementation,US,Vogtle Unit 3 begins commercial operation in Georgia — first new US nuclear reactor to come online in over 30 years,less_restrictive,https://www.eia.gov/todayinenergy/detail.php?id=61963
+2023-08-03,nuclear,proposal,US,NRC approves first small modular reactor design (NuScale VOYGR),less_restrictive,https://www.nrc.gov/reactors/new-reactors/smrs/nuscale.html
+2023-11-22,nuclear,proposal,INTL,COP28 declaration — 25 countries pledge to triple nuclear capacity by 2050,less_restrictive,https://www.iaea.org/
+2024-02-28,nuclear,implementation,US,House passes Atomic Energy Advancement Act — reduces advanced reactor licensing fees and modernizes NRC environmental review processes,less_restrictive,https://www.congress.gov/
+2024-03-04,nuclear,proposal,US,NRC commissioners approve revised Part 53 draft rule for advanced reactor licensing framework — opens for public comment,less_restrictive,https://www.nrc.gov/reactors/new-reactors/advanced/modernizing/rulemaking/part-53
+2024-03-20,nuclear,implementation,JP,Japan passes legislation to allow nuclear plants to operate beyond 60 years,less_restrictive,https://www.nra.go.jp/english/
+2024-03-20,nuclear,implementation,INTL,NRC Canadian Nuclear Safety Commission and UK Office for Nuclear Regulation sign historic trilateral cooperation agreement on SMR regulation,less_restrictive,https://www.nrc.gov/
+2024-04-01,nuclear,implementation,US,Vogtle Unit 4 begins commercial operation — completes first new US nuclear construction project since 1990s at a final cost exceeding $30 billion,less_restrictive,https://www.eia.gov/todayinenergy/detail.php?id=61963
+2024-05-18,nuclear,implementation,US,Prohibiting Russian Uranium Imports Act signed — bans enriched uranium from Russia reshaping global nuclear fuel supply chain,more_restrictive,https://www.congress.gov/
+2024-07-09,nuclear,implementation,US,Biden signs ADVANCE Act — landmark bipartisan nuclear legislation cuts licensing fees for advanced reactors and streamlines NRC permitting,less_restrictive,https://www.congress.gov/bill/118th-congress/senate-bill/1111
+2024-09-01,nuclear,implementation,US,DOE approves $1.52 billion loan guarantee for Holtec to restart Palisades nuclear plant in Michigan — first US nuclear plant restart from full decommissioning,less_restrictive,https://www.energy.gov/
+2024-09-16,nuclear,implementation,US,NRC issues construction permit to Abilene Christian University for molten salt research reactor — first non-LWR permit in decades,less_restrictive,https://www.nrc.gov/
+2024-09-20,nuclear,proposal,US,Microsoft signs agreement to restart Three Mile Island Unit 1 for AI data center power,less_restrictive,https://www.nrc.gov/
+2024-10-31,nuclear,proposal,US,NRC publishes proposed Part 53 rule in Federal Register — new voluntary technology-inclusive licensing framework for advanced reactors,less_restrictive,https://www.nrc.gov/reactors/new-reactors/advanced/modernizing/rulemaking/part-53
+2024-11-01,nuclear,proposal,US,Amazon and Google announce nuclear power agreements for data centers,less_restrictive,https://www.energy.gov/
+2024-11-12,nuclear,proposal,US,Biden administration releases US Nuclear Energy Deployment Framework — targets tripling nuclear capacity to 200 GW by 2050,less_restrictive,https://www.energy.gov/
+2024-11-20,nuclear,implementation,US,NRC approves construction permits for Kairos Power Hermes 2 test reactors in Tennessee — advances fluoride salt-cooled reactor technology,less_restrictive,https://www.nrc.gov/
+2025-01-20,nuclear,proposal,US,Trump administration executive order to accelerate nuclear permitting and SMR deployment,less_restrictive,https://www.whitehouse.gov/
+2025-05-23,nuclear,implementation,US,Trump issues four executive orders to expand nuclear reactor deployments — mandates NRC complete reviews within 18 months and expands DOE/DOD licensing roles,less_restrictive,https://www.whitehouse.gov/
+2025-05-29,nuclear,implementation,US,NRC approves NuScale US460 SMR plant design (462 MW) — second NuScale design approval completed ahead of schedule,less_restrictive,https://www.nrc.gov/
+2016-01-27,ai,proposal,INTL,World Economic Forum report on Fourth Industrial Revolution raises AI governance concerns,neutral,https://www.weforum.org/
+2016-09-01,ai,proposal,US,Obama White House releases National AI R&D Strategic Plan — first US federal AI strategy,neutral,https://www.whitehouse.gov/
+2016-10-12,ai,proposal,US,White House report: Preparing for the Future of Artificial Intelligence — calls for governance,neutral,https://obamawhitehouse.archives.gov/
+2017-01-01,ai,proposal,INTL,Asilomar AI Principles published — 23 principles for beneficial AI signed by researchers,neutral,https://futureoflife.org/ai-principles/
+2018-04-25,ai,proposal,EU,EU High-Level Expert Group on AI established — begins drafting AI ethics guidelines,neutral,https://digital-strategy.ec.europa.eu/
+2018-05-25,ai,implementation,EU,GDPR takes effect — major implications for AI data practices across Europe,more_restrictive,https://gdpr.eu/
+2018-07-01,ai,proposal,CN,China State Council issues three-year AI development action plan,neutral,https://www.gov.cn/
+2019-04-08,ai,proposal,EU,EU High-Level Expert Group publishes Ethics Guidelines for Trustworthy AI,neutral,https://digital-strategy.ec.europa.eu/
+2019-05-22,ai,proposal,INTL,OECD AI Principles adopted by 42 countries — first intergovernmental AI standard,neutral,https://oecd.ai/en/ai-principles
+2019-06-28,ai,proposal,INTL,G20 endorses OECD AI Principles at Osaka summit,neutral,https://www.g20.org/
+2020-02-19,ai,proposal,EU,European Commission White Paper on AI — proposes risk-based regulatory framework,more_restrictive,https://ec.europa.eu/
+2021-04-21,ai,proposal,EU,European Commission publishes draft EU AI Act — world's first comprehensive AI regulation,more_restrictive,https://eur-lex.europa.eu/
+2021-10-01,ai,proposal,CN,China publishes draft Algorithm Recommendation Regulations for comment,more_restrictive,https://www.cac.gov.cn/
+2022-03-01,ai,implementation,CN,China Algorithm Recommendation Provisions take effect — regulates content recommendation AI,more_restrictive,https://www.cac.gov.cn/
+2023-01-10,ai,implementation,CN,China Deep Synthesis (deepfake) regulations take effect — jointly issued by CAC MIIT and MPS,more_restrictive,https://www.cac.gov.cn/
+2022-11-30,ai,milestone,INTL,OpenAI launches ChatGPT — triggers global public and regulatory attention to generative AI,neutral,https://openai.com/
+2023-03-14,ai,milestone,INTL,OpenAI releases GPT-4 — accelerates AI capability debate,neutral,https://openai.com/
+2023-03-22,ai,proposal,INTL,Open letter signed by 1000+ researchers calling for 6-month pause on large AI training,more_restrictive,https://futureoflife.org/open-letter/pause-giant-ai-experiments/
+2023-03-31,ai,implementation,IT,Italy temporarily bans ChatGPT over GDPR concerns — first national AI product ban,more_restrictive,https://www.garanteprivacy.it/
+2023-04-01,ai,proposal,CN,China draft regulations on generative AI published for comment,more_restrictive,https://www.cac.gov.cn/
+2023-05-02,ai,proposal,US,Biden White House meets with AI company leaders — voluntary commitments discussed,neutral,https://www.whitehouse.gov/
+2023-06-14,ai,implementation,EU,European Parliament passes its version of the EU AI Act,more_restrictive,https://www.europarl.europa.eu/
+2023-07-13,ai,implementation,CN,China implements Generative AI Regulations — requires security assessments,more_restrictive,https://www.cac.gov.cn/
+2023-07-21,ai,proposal,US,Seven major AI companies make voluntary commitments to Biden White House on AI safety,neutral,https://www.whitehouse.gov/
+2023-10-30,ai,implementation,US,Biden Executive Order on Safe Secure and Trustworthy AI — sweeping federal AI governance,more_restrictive,https://www.whitehouse.gov/briefing-room/presidential-actions/2023/10/30/
+2023-10-30,ai,proposal,INTL,G7 Hiroshima AI Process releases voluntary Code of Conduct for advanced AI systems — first G7-level governance framework for foundation models,neutral,https://www.g7.utoronto.ca/
+2023-11-01,ai,implementation,INTL,UK AI Safety Summit at Bletchley Park — 28 nations sign Bletchley Declaration on frontier AI,neutral,https://www.gov.uk/government/topical-events/ai-safety-summit-2023
+2023-11-17,ai,milestone,INTL,OpenAI board fires then reinstates Sam Altman — major corporate governance crisis,neutral,https://openai.com/
+2023-12-08,ai,milestone,INTL,EU trilogue negotiators reach political agreement on EU AI Act text,more_restrictive,https://ec.europa.eu/
+2024-02-07,ai,proposal,US,California SB 1047 AI safety bill introduced — would impose liability on large AI developers,more_restrictive,https://leginfo.legislature.ca.gov/
+2024-02-01,ai,implementation,JP,Japan launches AI Safety Institute (AISI) — one of the first national AI safety institutes outside the US and UK,neutral,https://www.meti.go.jp/
+2024-02-21,ai,milestone,INTL,Google DeepMind releases Gemini 1.5 Pro — long-context frontier model,neutral,https://deepmind.google/
+2024-03-13,ai,implementation,EU,EU Parliament approves final EU AI Act text,more_restrictive,https://www.europarl.europa.eu/
+2024-05-13,ai,milestone,INTL,OpenAI releases GPT-4o — multimodal capabilities accelerate deployment,neutral,https://openai.com/
+2024-05-17,ai,implementation,US,Colorado Governor signs Colorado AI Act (SB 24-205) — first comprehensive US state AI law targeting algorithmic discrimination in high-risk AI systems,more_restrictive,https://leg.colorado.gov/bills/sb24-205
+2024-05-21,ai,proposal,INTL,AI Seoul Summit — 27 nations sign Seoul Declaration on AI safety; 10 countries and EU pledge to form International Network of AI Safety Institutes,neutral,https://www.gov.uk/government/topical-events/ai-seoul-summit-2024
+2024-05-21,ai,proposal,INTL,AI Seoul Summit — 20 major AI companies including Anthropic Google and OpenAI sign Frontier AI Safety Commitments pledging risk frameworks and transparency,neutral,https://www.gov.uk/government/topical-events/ai-seoul-summit-2024
+2024-07-12,ai,implementation,EU,EU AI Act published in Official Journal of the EU — begins phased implementation countdown,more_restrictive,https://eur-lex.europa.eu/
+2024-07-27,ai,proposal,US,FTC launches inquiry into AI partnerships between major tech firms and AI startups,more_restrictive,https://www.ftc.gov/
+2024-08-01,ai,implementation,EU,EU AI Act enters into force,more_restrictive,https://eur-lex.europa.eu/
+2024-09-05,ai,proposal,INTL,Council of Europe Framework Convention on AI opens for signature — first legally binding international AI treaty covering human rights and rule of law,more_restrictive,https://www.coe.int/
+2024-09-29,ai,implementation,US,California Governor vetoes SB 1047 — major AI safety bill defeated,less_restrictive,https://www.gov.ca.gov/
+2024-10-22,ai,proposal,INTL,International AI Safety Report published by panel of 75 experts,neutral,https://www.gov.uk/
+2024-11-01,ai,proposal,US,US AI Safety Institute Consortium (AISIC) launches with 200+ member organizations including Google Anthropic and Microsoft,neutral,https://www.nist.gov/
+2025-01-20,ai,implementation,US,Trump administration revokes Biden AI Executive Order — major deregulatory shift,less_restrictive,https://www.whitehouse.gov/
+2025-01-21,ai,milestone,INTL,DeepSeek R1 released — Chinese open-source model shocks Western AI industry,neutral,https://deepseek.com/
+2025-01-23,ai,implementation,US,Trump signs executive order Removing Barriers to American Leadership in AI — revokes Biden AI EO and redirects federal AI policy toward deregulation,less_restrictive,https://www.whitehouse.gov/
+2025-02-10,ai,proposal,INTL,AI Action Summit in Paris — 60 countries endorse inclusive AI declaration; US and UK decline to sign; Macron announces 109B EUR private AI investment in France,neutral,https://www.elysee.fr/
+2025-02-11,ai,implementation,EU,EU AI Act first prohibited AI practices provisions take effect,more_restrictive,https://eur-lex.europa.eu/
+2025-07-01,ai,implementation,US,US Senate votes 99-1 to remove proposed 10-year moratorium on state AI laws from federal budget reconciliation bill,less_restrictive,https://www.congress.gov/
+2025-07-18,ai,proposal,EU,European Commission publishes draft Guidelines on EU AI Act provisions for General Purpose AI models,more_restrictive,https://ec.europa.eu/
+2025-12-11,ai,implementation,US,Trump signs EO Ensuring a National Policy Framework for AI — directs DOJ to create AI Litigation Task Force to challenge state AI laws deemed onerous,less_restrictive,https://www.whitehouse.gov/presidential-actions/2025/12/eliminating-state-law-obstruction-of-national-artificial-intelligence-policy/
